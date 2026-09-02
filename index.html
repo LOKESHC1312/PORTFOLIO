@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokesh's - Portfolio</title>
+    <meta name="description" content="Portfolio of Lokesh — GenAI Engineer, Python Developer, and UI/UX Designer building practical digital experiences.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════ NAVBAR ═══════════════════════════════════ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo"><svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>LOKESH C</a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-item active">Home</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                    <li><a href="#projects" class="nav-item">Projects</a></li>
+                    <li><a href="#skills" class="nav-item">Skills</a></li>
+                    <li><a href="#achievements" class="nav-item">Achievements</a></li>
+                    <li><a href="#contact" class="nav-item">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-links">
+                <li><a href="#home" class="mobile-item">Home</a></li>
+                <li><a href="#about" class="mobile-item">About</a></li>
+                <li><a href="#projects" class="mobile-item">Projects</a></li>
+                <li><a href="#skills" class="mobile-item">Skills</a></li>
+                <li><a href="#achievements" class="mobile-item">Achievements</a></li>
+                <li><a href="#contact" class="mobile-item">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+    <section id="home" class="hero">
+        <!-- Subtle background grid -->
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-gradient"></div>
+        </div>
+
+
+        <div class="container hero-wrapper">
+            <!-- LEFT — Content -->
+            <div class="hero-left">
+                <p class="hero-eyebrow reveal-up">HELLO, I'M</p>
+                <h1 class="hero-title reveal-up" style="--delay:.05s">LOKESH</h1>
+                <div class="hero-role-wrapper reveal-up" style="--delay:.1s">
+                    <div class="hero-role-track" id="role-track">
+                        <span class="hero-role">GenAI Engineer</span>
+                    </div>
+                </div>
+                <div class="hero-cta reveal-up" style="--delay:.18s">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="ri-arrow-right-line btn-icon"></i>
+                    </a>
+                    <a href="LOKESH C RESUME.pdf" target="_blank" class="btn btn-outline">
+                        <span>Resume</span>
+                        <i class="ri-arrow-right-up-line btn-icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT — Profile photo -->
+            <div class="hero-right reveal-up" style="--delay:.15s">
+                <div class="profile-frame">
+                    <div class="profile-frame-border"></div>
+                    <div class="profile-image-wrapper">
+                        <img src="1.png" alt="Lokesh" class="profile-img" loading="eager">
+                    </div>
+                    <div class="profile-accent-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ ABOUT ═══════════════════════════════════ -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-num">02</span>
+                <span class="section-dash"></span>
+                <span>ABOUT</span>
+            </div>
+            <h2 class="section-title reveal-up" style="--delay:.05s">About Me</h2>
+
+            <div class="about-grid">
+                <div class="about-text reveal-up" style="--delay:.1s">
+                    <p>
+                        I am a B.Tech Computer Science and Business Systems student passionate about software development.
+                        I enjoy building practical digital experiences and solving real-world problems.
+                    </p>
+                </div>
+
+                <div class="about-stats">
+                    <!-- Featured stat — larger -->
+                    <div class="stat-card stat-card--featured reveal-up" style="--delay:.12s">
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">LeetCode Problems</span>
+                        <span class="stat-accent"></span>
+                    </div>
+                    <!-- Smaller stats -->
+                    <div class="stat-card reveal-up" style="--delay:.16s">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">LeetCode Badges</span>
+                    </div>
+                    <div class="stat-card reveal-up" style="--delay:.2s">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Hackathon Finalist Achievements</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ PROJECTS ═══════════════════════════════════ -->
+    <section id="projects" class="section section--projects">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-num">03</span>
+                <span class="section-dash"></span>
+                <span>WORK</span>
+            </div>
+            <h2 class="section-title reveal-up" style="--delay:.05s">Projects</h2>
+
+            <div class="projects-stack">
+
+                <!-- PROJECT 01 — Featured -->
+                <article class="pcard pcard--featured reveal-up" style="--delay:.1s">
+                    <div class="pcard-accent"></div>
+                    <div class="pcard-inner">
+                        <div class="pcard-header">
+                            <span class="pcard-num">01</span>
+                            <span class="pcard-divider"></span>
+                            <span class="pcard-year">2026</span>
+                        </div>
+                        <h3 class="pcard-title">Alumni Data Management System</h3>
+                        <p class="pcard-desc">Centralized platform for managing alumni and student records with role-based modules and secure authentication.</p>
+                        <ul class="pcard-features">
+                            <li>Student, Alumni and Admin login modules</li>
+                            <li>Secure authentication</li>
+                            <li>Role-based access control</li>
+                            <li>Automatic student-to-alumni profile transition</li>
+                            <li>Continuous alumni engagement</li>
+                        </ul>
+                        <div class="pcard-tech">
+                            <span class="pcard-chip">MERN</span>
+                        </div>
+                        <div class="pcard-actions">
+                            <a href="https://github.com/LOKESHC1312/Alumni_Management_System" target="_blank" rel="noopener noreferrer" class="pcard-btn">
+                                <i class="ri-github-fill"></i>
+                                <span>View on GitHub</span>
+                                <i class="ri-arrow-right-up-line pcard-btn-arrow"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 02 + 03 grid -->
+                <div class="projects-grid">
+
+                    <!-- PROJECT 02 -->
+                    <article class="pcard reveal-up" style="--delay:.1s">
+                        <div class="pcard-accent"></div>
+                        <div class="pcard-inner">
+                            <div class="pcard-header">
+                                <span class="pcard-num">02</span>
+                                <span class="pcard-divider"></span>
+                                <span class="pcard-year">2026</span>
+                            </div>
+                            <h3 class="pcard-title">Campus Lost &amp; Found Portal</h3>
+                            <p class="pcard-desc">Web-based platform for students to report, search and recover lost and found items within a college campus.</p>
+                            <ul class="pcard-features">
+                                <li>Student authentication</li>
+                                <li>Item reporting &amp; CRUD operations</li>
+                                <li>Image upload</li>
+                                <li>Search, category, location &amp; status filtering</li>
+                                <li>Admin dashboard</li>
+                                <li>User and item management</li>
+                            </ul>
+                            <div class="pcard-tech">
+                                <span class="pcard-chip">PHP</span>
+                                <span class="pcard-chip">MySQL</span>
+                                <span class="pcard-chip">HTML</span>
+                                <span class="pcard-chip">CSS</span>
+                                <span class="pcard-chip">JavaScript</span>
+                                <span class="pcard-chip">XAMPP</span>
+                            </div>
+                            <div class="pcard-actions">
+                                <a href="https://github.com/LOKESHC1312/Campus-Lost_Found-Portal" target="_blank" rel="noopener noreferrer" class="pcard-btn">
+                                    <i class="ri-github-fill"></i>
+                                    <span>View on GitHub</span>
+                                    <i class="ri-arrow-right-up-line pcard-btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 03 -->
+                    <article class="pcard reveal-up" style="--delay:.18s">
+                        <div class="pcard-accent"></div>
+                        <div class="pcard-inner">
+                            <div class="pcard-header">
+                                <span class="pcard-num">03</span>
+                                <span class="pcard-divider"></span>
+                                <span class="pcard-year">2026</span>
+                            </div>
+                            <h3 class="pcard-title">Shortify</h3>
+                            <p class="pcard-desc">Smart URL Shortening and Link Management System.</p>
+                            <ul class="pcard-features">
+                                <li>Custom short links</li>
+                                <li>QR code generation</li>
+                                <li>Click analytics</li>
+                                <li>Visit history</li>
+                                <li>Link expiration</li>
+                            </ul>
+                            <div class="pcard-tech">
+                                <span class="pcard-chip">React</span>
+                                <span class="pcard-chip">Tailwind CSS</span>
+                                <span class="pcard-chip">Express.js</span>
+                                <span class="pcard-chip">MongoDB</span>
+                            </div>
+                            <div class="pcard-actions">
+                                <a href="https://github.com/LOKESHC1312/Url_Shortener" target="_blank" rel="noopener noreferrer" class="pcard-btn">
+                                    <i class="ri-github-fill"></i>
+                                    <span>View on GitHub</span>
+                                    <i class="ri-arrow-right-up-line pcard-btn-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ SKILLS ═══════════════════════════════════ -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-num">04</span>
+                <span class="section-dash"></span>
+                <span>EXPERTISE</span>
+            </div>
+            <h2 class="section-title reveal-up" style="--delay:.05s">What I work with</h2>
+
+            <div class="skills-grid">
+                <div class="skill-group reveal-up" style="--delay:.08s">
+                    <h3 class="skill-group-title"><i class="ri-code-s-slash-line"></i> Programming</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">PHP</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal-up" style="--delay:.12s">
+                    <h3 class="skill-group-title"><i class="ri-layout-line"></i> Frontend</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">HTML5</span>
+                        <span class="skill-chip">CSS3</span>
+                        <span class="skill-chip">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal-up" style="--delay:.16s">
+                    <h3 class="skill-group-title"><i class="ri-server-line"></i> Backend</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Flask</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal-up" style="--delay:.2s">
+                    <h3 class="skill-group-title"><i class="ri-database-2-line"></i> Database</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">MySQL</span>
+                        <span class="skill-chip">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal-up" style="--delay:.24s">
+                    <h3 class="skill-group-title"><i class="ri-tools-line"></i> Tools</h3>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Git</span>
+                        <span class="skill-chip">GitHub</span>
+                        <span class="skill-chip">Postman</span>
+                        <span class="skill-chip">XAMPP</span>
+                        <span class="skill-chip">VS Code</span>
+                        <span class="skill-chip">Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ ACHIEVEMENTS ═══════════════════════════════════ -->
+    <section id="achievements" class="section section--achievements">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-num">05</span>
+                <span class="section-dash"></span>
+                <span>RECOGNITION</span>
+            </div>
+            <h2 class="section-title reveal-up" style="--delay:.05s">Achievements</h2>
+
+            <div class="achievements-list">
+                <div class="achievement reveal-up" style="--delay:.08s">
+                    <span class="achievement-num">01</span>
+                    <div class="achievement-divider"></div>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">Road Safety UYIR Hackathon 2025</h3>
+                        <span class="achievement-tag">Finalist</span>
+                    </div>
+                </div>
+                <div class="achievement reveal-up" style="--delay:.14s">
+                    <span class="achievement-num">02</span>
+                    <div class="achievement-divider"></div>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">Sunhacks Maharashtra Hackathon 2025</h3>
+                        <span class="achievement-tag">Finalist</span>
+                    </div>
+                </div>
+                <div class="achievement reveal-up" style="--delay:.2s">
+                    <span class="achievement-num">03</span>
+                    <div class="achievement-divider"></div>
+                    <div class="achievement-body">
+                        <h3 class="achievement-title">LeetCode</h3>
+                        <span class="achievement-tag">250+ Problems Solved · 3 Badges</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ CONTACT ═══════════════════════════════════ -->
+    <section id="contact" class="section section--contact">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-num">06</span>
+                <span class="section-dash"></span>
+                <span>CONNECT</span>
+            </div>
+            <h2 class="section-title section-title--contact reveal-up" style="--delay:.05s">Let's Connect</h2>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/lokesh-c2005" target="_blank" class="contact-link reveal-up" style="--delay:.12s">
+                    <span class="contact-link-name"><i class="ri-linkedin-box-fill"></i> LinkedIn</span>
+                    <span class="contact-link-arrow">↗</span>
+                </a>
+                <a href="https://github.com/LOKESHC1312" target="_blank" class="contact-link reveal-up" style="--delay:.15s">
+                    <span class="contact-link-name"><i class="ri-github-fill"></i> GitHub</span>
+                    <span class="contact-link-arrow">↗</span>
+                </a>
+                <a href="https://leetcode.com/u/Lokesh__13/" target="_blank" class="contact-link reveal-up" style="--delay:.18s">
+                    <span class="contact-link-name"><i class="ri-code-box-fill"></i> LeetCode</span>
+                    <span class="contact-link-arrow">↗</span>
+                </a>
+                <a href="mailto:lokeshvj2005@gmail.com" class="contact-link reveal-up" style="--delay:.21s">
+                    <span class="contact-link-name"><i class="ri-mail-line"></i> Email</span>
+                    <span class="contact-link-arrow">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Lokesh Chinnamani</span>
+            <span class="footer-sep">·</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
